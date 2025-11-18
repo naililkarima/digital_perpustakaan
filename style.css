@@ -1,0 +1,172 @@
+/* Pengaturan Dasar */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2 { color: #0056b3; }
+hr { border: none; border-top: 1px solid #eee; margin: 20px 0; }
+
+/* 1. Style untuk Chapter Scorecard */
+#book-actions { margin: 20px 0; }
+
+.read-book-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.scorecard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+    transition: box-shadow 0.3s ease;
+}
+
+.scorecard-score {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #007bff;
+    margin: 0 20px;
+    min-width: 80px;
+    text-align: center;
+}
+
+.quiz-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* 2. Style untuk Modal (Umum) */
+.modal-overlay {
+    display: none; /* Sembunyi default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 900px;
+    height: 80vh;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close-button, .close-quiz-button {
+    color: #aaa;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 3. Style Khusus Reader Content */
+#reader-content {
+    height: calc(100% - 40px);
+    overflow-y: auto;
+    line-height: 1.8;
+    font-size: 1.1em;
+}
+
+/* 4. Style Khusus Kuis */
+.quiz-content { max-height: 90vh; overflow: hidden; }
+
+#question-text {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.option-button {
+    padding: 20px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.2s, transform 0.1s;
+}
+.options-grid button:nth-child(1) { background-color: #ffcccc; }
+.options-grid button:nth-child(2) { background-color: #ccffcc; }
+.options-grid button:nth-child(3) { background-color: #ccccff; }
+.options-grid button:nth-child(4) { background-color: #ffffcc; }
+
+.correct {
+    background-color: #4CAF50 !important; /* Hijau */
+    color: white;
+}
+
+.incorrect {
+    background-color: #f44336 !important; /* Merah */
+    color: white;
+}
+
+#quiz-navigation {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+#next-question-btn {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#next-question-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
