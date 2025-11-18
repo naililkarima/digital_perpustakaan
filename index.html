@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Buku | Perpus Digital</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="book-title"></h1>
+        <p id="book-description"></p>
+
+        <div id="book-actions">
+            </div>
+
+        <hr>
+
+        <h2>📊 The Chapter Scorecard</h2>
+        <p>Skor rata-rata kelas Anda untuk setiap bab:</p>
+        
+        <div id="scorecard-container">
+            </div>
+    </div>
+
+    <div id="reader-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="reader-content">
+                <h3>Memuat Buku...</h3>
+                <p>Ini adalah simulasi tampilan baca digital. Di aplikasi nyata, ini akan memuat file ePub atau PDF.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="quiz-modal" class="modal-overlay">
+        <div class="modal-content quiz-content">
+            <span class="close-quiz-button">&times;</span>
+            <div id="quiz-header">
+                </div>
+            <div id="quiz-area">
+                <div id="question-container">
+                    <h3 id="question-text"></h3>
+                    <div id="options-container" class="options-grid">
+                        </div>
+                </div>
+
+                <div id="quiz-navigation">
+                    <button id="next-question-btn" disabled>Lanjut</button>
+                </div>
+
+                <div id="results-container" style="display:none;">
+                    <h2>🎉 Kuis Selesai!</h2>
+                    <p>Skor Anda: <strong id="final-score"></strong></p>
+                    <p>Silakan *refresh* halaman untuk melihat rata-rata kelas Anda yang baru!</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
